@@ -46,7 +46,12 @@
         #0774f8 6px 8px);
       clip-path: polygon(0 0, 100% 1rem, 100% 100%, 0 100%);
     }
-    h1 { margin: 0; font-size: 15px; font-weight: 500; }
+    /* Desktop: slightly larger text and a wider column */
+    @media (min-width: 768px) {
+      body { font-size: 16px; line-height: 1.65; }
+      main { max-width: 39rem; }
+    }
+    h1 { margin: 0; font-size: inherit; font-weight: 500; }
     p { margin: 0 0 1rem; }
     .muted { color: var(--muted); }
     a {
